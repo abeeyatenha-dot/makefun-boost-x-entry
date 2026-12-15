@@ -3,9 +3,9 @@
 ![make.fun live badge](https://make.fun/badge/boost-x-daily-20261214-2000.svg)
 ![make.fun rank badge](https://make.fun/badge/boost-x-daily-20261214-2000/abeeyatenha-dot/makefun-boost-x-entry/rank.svg)
 ![make.fun reward badge](https://make.fun/badge/boost-x-daily-20261214-2000/abeeyatenha-dot/makefun-boost-x-entry/reward.svg)
-Bounty: https://make.fun/bounty/boost-x-daily-20261214-2000
+Bounty: [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261214-2000)
 
-Bounty: https://make.fun/bounty/boost-x-daily-20261214-2000
+Bounty: [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261214-2000)
 Deadline: Rabu 16 Desember 2026 pukul 03.00 WIB
 Hadiah: $100 untuk 50 tempat (juara 1 $20), gratis masuk.
 
