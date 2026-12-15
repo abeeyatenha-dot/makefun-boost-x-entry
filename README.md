@@ -1,11 +1,16 @@
 # Entry — Boost make.fun's newest posts on X
 
+![make.fun live badge](https://make.fun/badge/boost-x-daily-20261214-2000.svg)
+![make.fun rank badge](https://make.fun/badge/boost-x-daily-20261214-2000/abeeyatenha-dot/makefun-boost-x-entry/rank.svg)
+![make.fun reward badge](https://make.fun/badge/boost-x-daily-20261214-2000/abeeyatenha-dot/makefun-boost-x-entry/reward.svg)
+Bounty: https://make.fun/bounty/boost-x-daily-20261214-2000
+
 Bounty: https://make.fun/bounty/boost-x-daily-20261214-2000
 Deadline: Rabu 16 Desember 2026 pukul 03.00 WIB
 Hadiah: $100 untuk 50 tempat (juara 1 $20), gratis masuk.
 
 ## Status
-4 posting quote X Adi (@ggggoyiii) sudah jadi dan di-like posting aslinya pada 15 Des 2026 dini hari WIB.
+4 posting quote X Adi (@gggoyiii) sudah jadi dan di-like posting aslinya pada 15 Des 2026 dini hari WIB.
 `POSTS.json` sudah diisi 4 link posting Adi dan `node main.ts` lolos dua kali (exit 0).
 Adi menyetujui submit pada 15 Des 2026 pagi ("Ya submit"), tetapi formulir make.fun
 mewajibkan tautan repo/commit GitHub publik (repo dibuat setelah 15 Des 03.00 WIB,
